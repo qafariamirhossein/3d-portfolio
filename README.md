@@ -24,10 +24,11 @@
 Explore the live demonstration of the project:
 [reactjs18-3d-portfolio](https://reactjs18-3-d-portfolio.vercel.app/)
 
-## 📝 Description
+## 📝 Overview
 
-**3D Portfolio** is a well-designed and fully functional portfolio website that is built with
-React.js and Three.js. It is a fully responsive website that works well on all devices.
+A responsive, interactive portfolio built with React, TypeScript, and Three.js. It brings together a 3D hero experience and dedicated sections for about, experience, skills, projects, testimonials, and contact details. The site also includes a blog, portfolio project detail pages, and a theme toggle.
+
+The interface is powered by React Three Fiber and Drei for 3D scenes, Framer Motion for animation, and Tailwind CSS for styling. Vite handles local development and production builds.
 
 <details><summary><b>Folder Structure</b></summary>
 
